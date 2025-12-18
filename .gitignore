@@ -1,0 +1,25 @@
+﻿# Node modules - NO SUBIR
+node_modules/
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env*.local
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Dependencias
+/vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Uploads (si son temporales)
+/uploads/temp/
